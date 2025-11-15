@@ -1,0 +1,71 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+venv/
+ENV/
+env/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Models (sẽ được download khi chạy)
+models/*
+!models/.gitkeep
+
+# Output files
+output_voice_clone/
+*.wav
+*.mp3
+*.srt
+*.list.txt
+
+# Build files
+build_output/
+dist/
+*.exe
+*.spec
+*.iss
+installer_output/
+*.cache
+
+# macOS build files
+*.app
+*.dmg
+*.pkg
+.DS_Store
+*.app.dSYM
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.log
+*.crdownload
+
